@@ -58,7 +58,11 @@ docker run -p 6333:6333 -p 6334:6334 \
 -v $(pwd)/qdrant_storage:/qdrant/storage \
 qdrant/qdrant
 ```
-### 4. Run the System
+### 4. To create the Knowledge base (which contains the realted concepts in .md files and .cpp basic/relavent code examples)
+```bash
+python src/ingest.py
+```
+### 5. Run the System
 ## Terminal 1 (Backend API):
 ```bash
 python src/main.py
