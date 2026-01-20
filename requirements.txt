@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+langchain
+langchain-community
+langchain-huggingface
+langchain-qdrant
+langgraph
+qdrant-client
+sentence-transformers
+pydantic

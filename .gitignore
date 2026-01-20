@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.log
+
+# Environment Variables (CRITICAL)
+.env
+
+# Vector Database (Local storage)
+qdrant_storage/
+
+# OS specific
+.DS_Store
+
+codestral.ipynb
+Chapter_ Arrays.txt
+concept_list.txt
+test.py
+test2.py
